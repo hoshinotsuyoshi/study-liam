@@ -1,5 +1,5 @@
 {
-  "name": "@liam-hq/cli",
+  "name": "@guitarpop/liam-cli",
   "description": "Command-line tool designed to generate a web application that displays ER diagrams. See https://liambx.com/docs/cli",
   "keywords": [
     "data-visualization",
@@ -15,7 +15,7 @@
   },
   "license": "Apache-2.0",
   "private": false,
-  "version": "0.7.14",
+  "version": "0.0.4",
   "type": "module",
   "publishConfig": {
     "access": "public"
@@ -76,6 +76,8 @@
     "lint:biome": "biome check .",
     "lint:eslint": "echo 'ESLint disabled for cli package' || eslint .",
     "lint:tsc": "tsc --noEmit",
+    "postpack": "node scripts/pack-cli.js post",
+    "prepack": "node scripts/pack-cli.js pre",
     "test": "vitest run"
   },
   "files": [
